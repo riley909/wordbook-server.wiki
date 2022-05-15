@@ -1,1 +1,1 @@
-DB schema
+<img src="https://user-images.githubusercontent.com/67426853/168311912-2c6c2d70-531d-4e1d-bd00-31cc01ecd593.png"/>
